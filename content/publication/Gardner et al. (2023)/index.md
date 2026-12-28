@@ -7,8 +7,8 @@ title: 'Confronting the climate crisis in Africa: just transitions and Extinctio
 authors:
   - P Gardner
   - O Adekola
-  - T Obrien
   - T Carvalho
+  - T O'Brien
 
 date: '2023-01-01T00:00:00Z'
 doi: '10.1080/03056244.2023.2283988'
@@ -34,7 +34,10 @@ featured: false
 # - name: Custom Link
 #   url: http://example.org
 
-url_pdf: 'https://www.tandfonline.com/doi/abs/10.1080/03056244.2023.2283988'
+url_pdf: ''
+links:
+  - name: Publisher
+    url: https://doi.org/10.1080/03056244.2023.2283988
 url_code: ''
 url_dataset: ''
 url_poster: ''

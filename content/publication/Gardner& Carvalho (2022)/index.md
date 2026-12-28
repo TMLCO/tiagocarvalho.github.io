@@ -33,7 +33,10 @@ featured: false
 # - name: Custom Link
 #   url: http://example.org
 
-url_pdf: 'https://library.oapen.org/handle/20.500.12657/59861'
+url_pdf: ''
+links:
+  - name: Open access
+    url: https://eprints.whiterose.ac.uk/id/eprint/188487/
 url_code: ''
 url_dataset: ''
 url_poster: ''

@@ -19,6 +19,9 @@ main:
   - name: Leadership & Service
     url: '#service'
     weight: 50
+  - name: Teaching & Supervision
+    url: '#teaching'
+    weight: 52
   - name: Research Data
     url: '#data'
     weight: 55

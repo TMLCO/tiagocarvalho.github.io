@@ -3,12 +3,16 @@ title: 'What explains global patterns of climate activism? A macro-level, cross-
 authors:
   - admin
   - Peter Gardner
-  - João Santos
-date: '2026-06-29T00:00:00Z'
+  - João M. Santos
+date: '2026-09-25T00:00:00Z'
 publication_types: ['article-journal']
-publication: "*Sociology* (accepted / in press)"
+doi: "10.1177/00380385261469693"
+publication: "*Sociology* (OnlineFirst)"
 publication_short: ""
-publication_status: 'Accepted / In press'
+publication_status: 'Published online'
+links:
+  - name: Publisher
+    url: https://doi.org/10.1177/00380385261469693
 featured: false
 projects: []
 slides: []

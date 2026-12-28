@@ -97,6 +97,6 @@ I received my PhD in Sociology from the University of Cambridge in 2019. In 2022
 
 From 2019 to 2020, I was a researcher at the Scuola Normale Superiore in Florence. I was also a FLAD Visiting Professor at Brown University in 2023 and a Visiting Professor at the University of Florence in 2024, and undertook research stays at Universidad Carlos III de Madrid and the University of York.
 
-My work has appeared in journals such as *Sociology*, *European Societies*, *Environmental Science & Policy*, *Housing Studies*, and *Social Movement Studies*, and I have contributed to volumes including the *Oxford Handbook of Climate Action* and the *Handbook of Research Methods and Applications for Social Movements*. I also write regularly for non-academic audiences in Portuguese and international publications.
+My work has appeared in journals such as *Sociology*, *The British Journal of Sociology*, *European Societies*, *Environmental Science & Policy*, *Housing Studies*, and *Social Movement Studies*, and I have contributed to volumes including the *Oxford Handbook of Climate Action* and the *Handbook of Research Methods and Applications for Social Movements*. I also write regularly for non-academic audiences in Portuguese and international publications. Since November 2026, I have coordinated the Editorial Board of CIES e-Working Papers.
 
 Beyond academia, I write and record music under the stage name [A Serious Man](https://open.spotify.com/intl-pt/artist/6wvrVvoW2T1XUEG6QdZA3S?si=bJvApfaMQbahz__sdTteeg).
