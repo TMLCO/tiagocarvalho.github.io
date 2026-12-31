@@ -43,7 +43,9 @@ sections:
       title: Research Projects
       subtitle: ''
       text: |-
-        - **Party in the Movement** (CEEC Individual, 2022–2026; funding originally planned through 2028) — research on party–movement relations and the role of political parties in contentious politics.
+        - **[Protest Survey Habitação — Participação e Mobilização](https://ciencia.iscte-iul.pt/projects/protest-survey-habitacao--partperfis-sociais-desigualdades-e-participacao-nos-protestos-pelo/2412)** (Principal Investigator, 2026–2027) — social profiles, inequalities and participation in protests for the right to housing. The registered project builds on research collaboration begun in 2023.
+        - **Social Construction of Protest and its Effects: Media depictions and Public Attitudes towards Protest in Spain in comparative perspective (SCOPE)** (research team member, 2026–2030; PI: Camilo Cristancho, Universitat de Barcelona; AEI grant PID2025-174088NB-I00; started 1 September 2026).
+        - **[Party in Movement: Movement and Parties in 21st century Southern Europe](https://ciencia.iscte-iul.pt/projects/party-in-movement-movement-and-parties-in-21st-century-southern-europe/1794)** (Principal Investigator, CEEC Individual, 16 June 2022–5 February 2026; funding originally planned through 2028) — research on party–movement relations and the role of political parties in contentious politics.
     design:
       columns: '2'
   - block: markdown
